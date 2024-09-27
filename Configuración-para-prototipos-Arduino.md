@@ -1,7 +1,7 @@
-## Configuración para prototipos Arduino
-
 https://github.com/cdrfiuba/thereminus/tree/master/thereminus
 
+
+## Configuración para prototipo Arduino
 
 Pines Arduino:
 
