@@ -25,8 +25,4 @@ Two projects are provided: scan_i2c for finding out the I2C address of your MMA7
 Use short cables for connecting. Follow the 3AD module reference circuit.
 
 ## Extra files
-![esp32-diagram](https:/
-[MMA7455 3AD.pdf](https://g
-[MMA7455L datasheet.pdf](https://github.com/user-attachments/files/17171704/MMA7455L.datasheet.pdf)
-ithub.com/user-attachments/files/17171703/MMA7455.3AD.pdf)
-/github.com/user-attachments/assets/ee39f585-3947-424d-a368-354d2236be6d)
+![esp32-diagram](https://github.com/user-attachments/assets/75fa8ccd-9843-473c-9206-094590e5f55a)
