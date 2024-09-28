@@ -26,3 +26,5 @@ Use short cables for connecting. Follow the 3AD module reference circuit.
 
 ## Extra files
 ![esp32-diagram](https://github.com/user-attachments/assets/75fa8ccd-9843-473c-9206-094590e5f55a)
+[MMA7455 3AD.pdf](https://github.com/user-attachments/files/17171733/MMA7455.3AD.pdf)
+
